@@ -168,7 +168,7 @@ After sorting and ranking the features, we created three separate product concep
 
 ### Product Concept 1: Clinical Monitoring Focus
 The first concept focuses primarily on accurate and reliable heart rate measurements. It would prioritize the features necessary for collecting high quality data and reducing inaccuracies.
-
+![](<image/HRT 1.png>)
 ##### Primary Features
 1. PPG optical heart rate sensor
 2. Dual wavelength LED system
@@ -186,7 +186,7 @@ This concept would be designed around users who place a high priority on having 
 
 ### Product Concept 2: Everyday Comfort and Simplicity
 The second concept focuses primarily on making the device comfortable and easy to use throughout the day. Rather than emphasizing advanced features, this concept combines the features that make the device simple, comfortable, and convenient.
-
+![](<image/HRT 2.png>)
 ##### Primary Features
 1. Hypoallergenic silicone strap
 2. Ventilated strap pattern
@@ -205,6 +205,7 @@ This concept would be designed for users who want continuous heart rate monitori
 
 ### Product Concept 3: Affordable Modular Design
 The third concept focuses primarily on affordability, maintainability, and long term value. It combines the cost reduction features with enough monitoring and connectivity features to maintain the core functionality of the product.
+![](<image/HRT 3.png>)
 
 ##### Primary Features
 1. Off the shelf PPG sensor
