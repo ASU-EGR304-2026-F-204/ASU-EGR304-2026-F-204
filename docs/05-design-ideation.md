@@ -232,8 +232,9 @@ Overall, the three concepts represent different combinations of the same origina
 ## Step Four
 ![](<image/HRT 1.png>)
 ![](<image/HRT 2.png>)
+### The chosen design is the 3rd design. The rounded design will allow for it to be easily found and modular will little heartful edges. Keeping it simple while maintaining the needed room for all team member contributions.
 ![](<image/HRT 3.png>)
-**The chosen design is the 3rd design. The rounded design will allow for it to be easily found and modular will little heartful edges. Keeping it simple while maintaining the needed room for all team member contributions.**
+
 
 ---
 
