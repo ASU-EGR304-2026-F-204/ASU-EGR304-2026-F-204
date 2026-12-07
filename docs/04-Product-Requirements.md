@@ -64,7 +64,57 @@ Trip threshold set at 1.5 A ± 0.1 A.
 Must respond within <10 ms to over‑current events to avoid component damage.
 Includes status indication (LED or digital flag) to alert the user of fault
           conditions.
-  
+## Design Aspects
+Design Aspects – Heart Rate Monitor
+1. Hardware / Product Design
+- Design a compact, lightweight, and portable heart rate monitor.
+- Use a comfortable, skin-friendly enclosure suitable for extended use.
+- Include a reliable heart rate sensor capable of detecting changes in heart rate.
+- Ensure all electronic components are securely mounted and protected.
+- Design the enclosure to protect internal components from dust, sweat, and minor impacts.
+- Outsource the external product design to a professional designer to develop an ergonomic and visually appealing enclosure.
+- Ensure the enclosure allows easy access to charging ports, buttons, and other necessary connections.
+2. Software / Functionality
+- Develop software capable of collecting and processing heart rate data in real time.
+- Display heart rate readings in beats per minute (BPM).
+- Include signal filtering to reduce noise and improve reading accuracy.
+- Allow continuous heart rate monitoring while the device is operating.
+- Include basic error detection to identify disconnected sensors or unreliable readings.
+- Ensure the software operates efficiently to minimize battery consumption.
+- Allow collected heart rate data to be stored or transmitted if wireless connectivity is implemented.
+3. Interactivity & User Experience
+- Provide a simple and easy-to-read display showing current heart rate.
+- Include an accessible power button for turning the device on and off.
+- Provide clear indicators when the device is powered on, charging, or experiencing an error.
+- Ensure the device is easy to operate without requiring extensive instructions.
+- Provide immediate feedback when a heart rate reading is detected.
+- Minimize unnecessary buttons and complicated controls.
+- Ensure the display remains readable under different lighting conditions.
+4. Customization
+- Allow different display configurations, such as large BPM readings or additional monitoring information.
+- Provide adjustable screen brightness.
+- Allow users to select different measurement units or display preferences when applicable.
+- Offer customizable heart rate alerts for high or low readings.
+- Allow optional wireless connectivity for transferring data to external devices.
+- Provide different enclosure colors or strap designs if multiple product variations are manufactured.
+5. Manufacturing
+- Select electronic components that are readily available and cost-effective.
+- Design the PCB to minimize size, component count, and manufacturing complexity.
+- Use durable and lightweight materials for the external enclosure.
+- Ensure the product can be assembled efficiently with minimal specialized equipment.
+- Design the device for easy maintenance and replacement of common components when possible.
+- Perform quality-control testing on every manufactured unit.
+- Test the device under different operating conditions to verify consistent performance.
+- Consider manufacturing costs, component availability, and scalability before finalizing the design.
+6. Safety
+- Use skin-safe materials to prevent irritation during prolonged contact.
+- Ensure all electrical components are properly insulated to prevent accidental electrical contact.
+- Include battery protection against overcharging, overheating, and short circuits.
+- Ensure the device does not become excessively hot during extended operation.
+- Protect internal electronics from sweat and moisture.
+- Ensure the device provides a warning when sensor readings are unreliable or unavailable.
+- Include clear instructions explaining that the device is intended for general heart rate monitoring and is not a replacement for professional medical equipment.
+- Conduct testing to ensure the device operates safely and consistently under normal conditions.
 ## Open Questions
 
 * Can we design a battery system that lasts multiple days while still keeping the device lightweight and comfortable?
