@@ -4,12 +4,12 @@ title: Resources
 
 Below are an image and a video of all of our team's boards communicating with each other successfully.
 
-![Final Project](Final_Project.webp)
+![Final Project](./image/Final_Project.webp)
 
 *Figure 1: A photo of all of the team's boards together.*
 
 <video width="100%" controls>
-  <source src="demo.mp4" type="video/mp4">
+  <source src="./image/demo.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
