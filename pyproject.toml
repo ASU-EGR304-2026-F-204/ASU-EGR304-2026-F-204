@@ -1,0 +1,11 @@
+[project]
+name = "asu-egr304-2026-f-204"
+version = "1.0.0"
+description = "This website documents the current project of team 204 in the fall of 2026 for ASU's EGR 304 class."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mkdocs>=1.6.1",
+    "mkdocs-glightbox>=0.5.3",
+    "mkdocs-material>=9.7.7",
+]
