@@ -3,7 +3,16 @@ title: Team Block Diagram
 ---
 
 ![Block Diagram](./image/Team_Block.png)
-*Figure 1. Our block diagram.*Below are an image and a video of all of our team's boards communicating with each other successfully.
+*Figure 1. Our block diagram.*
+
+Below are an image and a video of all of our team's boards communicating with each other successfully.
+
+![Final Project Photo](./image/Final_Project.webp)
+
+<video width="100%" controls>
+  <source src="./image/demo.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
 
 Our block diagram was generated with draw.io. The draw.io files for our block diagram can be found [here](./image/Team_Block.zip).
 
