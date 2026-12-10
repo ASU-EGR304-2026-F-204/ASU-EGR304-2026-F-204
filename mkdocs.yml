@@ -1,6 +1,6 @@
 site_name: EGR 304 Team 204 Fall 2026 Report
-site_url: https://embedded-systems-design.github.io/EGR304TeamTemplate
-repo_url: https://github.com/embedded-systems-design/EGR304TeamTemplate
+site_url: https://asu-egr304-2026-f-204.github.io/ASU-EGR304-2026-F-204/
+repo_url: https://github.com/ASU-EGR304-2026-F-204/ASU-EGR304-2026-F-204
 edit_uri: edit/main/docs/
 theme:
   name: material
