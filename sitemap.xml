@@ -1,43 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/</loc>
-         <lastmod>2026-12-09</lastmod>
+         <loc>https://asu-egr304-2026-f-204.github.io/ASU-EGR304-2026-F-204/</loc>
+         <lastmod>2026-12-10</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/02-Team-Organization/</loc>
-         <lastmod>2026-12-09</lastmod>
+         <loc>https://asu-egr304-2026-f-204.github.io/ASU-EGR304-2026-F-204/02-Team-Organization/</loc>
+         <lastmod>2026-12-10</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/03-User-Needs-and%20Benchmarking/</loc>
-         <lastmod>2026-12-09</lastmod>
+         <loc>https://asu-egr304-2026-f-204.github.io/ASU-EGR304-2026-F-204/03-User-Needs-and%20Benchmarking/</loc>
+         <lastmod>2026-12-10</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/04-Product-Requirements/</loc>
-         <lastmod>2026-12-09</lastmod>
+         <loc>https://asu-egr304-2026-f-204.github.io/ASU-EGR304-2026-F-204/04-Product-Requirements/</loc>
+         <lastmod>2026-12-10</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/05-design-ideation/</loc>
-         <lastmod>2026-12-09</lastmod>
+         <loc>https://asu-egr304-2026-f-204.github.io/ASU-EGR304-2026-F-204/05-design-ideation/</loc>
+         <lastmod>2026-12-10</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/06-team-block-diagram/</loc>
-         <lastmod>2026-12-09</lastmod>
+         <loc>https://asu-egr304-2026-f-204.github.io/ASU-EGR304-2026-F-204/06-team-block-diagram/</loc>
+         <lastmod>2026-12-10</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/07-Resources/</loc>
-         <lastmod>2026-12-09</lastmod>
+         <loc>https://asu-egr304-2026-f-204.github.io/ASU-EGR304-2026-F-204/07-Resources/</loc>
+         <lastmod>2026-12-10</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/08-Reflection/</loc>
-         <lastmod>2026-12-09</lastmod>
+         <loc>https://asu-egr304-2026-f-204.github.io/ASU-EGR304-2026-F-204/08-Reflection/</loc>
+         <lastmod>2026-12-10</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
+         <loc>https://asu-egr304-2026-f-204.github.io/ASU-EGR304-2026-F-204/Appendix/Team%20Organization/</loc>
+         <lastmod>2026-12-10</lastmod>
          <changefreq>daily</changefreq>
     </url>
 </urlset>
